@@ -1,7 +1,6 @@
 # 🔧 Simple Code Review Assistant - MCP Assignment
 
-**Assignment Duration:** 6-8 Hours  
-**Target Audience:** Intermediate Level Developers  
+
 **Focus:** Model Context Protocol (MCP) Basics
 
 ## 🎯 Learning Objectives
