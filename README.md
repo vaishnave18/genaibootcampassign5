@@ -137,6 +137,11 @@ pip install mcp requests
 - Test all tools
 - Create demo
 
+## 📋 How You Will Be Evaluated
+
+- **Total marks:** 100. **Passing marks:** 70/100.
+- Evaluation focuses on **functionality**: MCP server runs, three tools (`get_repository`, `get_file_content`, `search_docs`) work, GitHub integration and docs search are demonstrated, and the client can exercise the tools. Basic implementations and reasonable variations in response structure are accepted. Code quality is secondary to a working, understandable solution.
+
 ## 📝 Submission Requirements (Minimal)
 
 ### Required Files
